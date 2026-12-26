@@ -4,7 +4,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="art/dots-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="art/dots-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/dots-dark.svg">
-  <img src="art/dots-light.svg" width="100%" alt="I ask data awkward questions, then check if the answer is just luck. Hundreds of dots from real data rearrange into a question mark and three charts.">
+  <img src="art/dots-light.svg" width="100%" alt="I ask data awkward questions then check if the answer is just luck. Hundreds of dots from real data rearrange into a question mark and three charts.">
 </picture>
 
 ### Three questions. Place your bet, then open it.
